@@ -14,9 +14,9 @@ I am learning programming and GitHub.
 
 \## Goals
 
-\-Learning programming
+\- Learning programming
 
-\-Understand Git and GitHub
+\- Understand Git and GitHub
 
-\-Build my first software project
+\- Build my first software project
 
